@@ -1,0 +1,5 @@
+{
+  "name": "Excel Cell Cleaner",
+  "description": "An application to upload an Excel file, remove empty cells within the first 200 rows and columns, and download the cleaned file.",
+  "requestFramePermissions": []
+}
